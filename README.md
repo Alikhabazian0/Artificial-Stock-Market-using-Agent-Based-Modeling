@@ -147,9 +147,6 @@ link: https://www.nature.com/articles/17290
 cite: DJ, WATTS. "Collective dynamics of'small-world'networks." Nature 393, no. 6684 (1998): 409-410.
 link: https://cir.nii.ac.jp/crid/1571417125648012800
 
-
-## ---
-
 ## Copyright and Usage Restrictions
 
 © 2026 Ali Khabazian. All rights reserved.
