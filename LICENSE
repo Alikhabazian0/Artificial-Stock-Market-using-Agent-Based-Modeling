@@ -1,21 +1,28 @@
-MIT License
+# Proprietary License — All Rights Reserved
 
-Copyright (c) 2025 ali khabazian
+Copyright © 2026 Ali Khabazian. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This repository, including its source code, documentation, models, algorithms, research materials, experimental results, and original written content, is the intellectual property of the copyright holder, except where otherwise indicated.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+No permission is granted to any individual, academic institution, research group, company, or other organization to use, reproduce, modify, distribute, publish, incorporate, or exploit any copyrighted material contained in this repository for any purpose, including but not limited to:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+- Academic and scientific research;
+- Academic publications, dissertations, and theses;
+- Commercial and business activities;
+- Software and product development;
+- Artificial intelligence and machine learning model training;
+- Derivative works and independent research projects.
+
+Any such use requires the prior explicit written permission of the copyright holder.
+
+Public availability of this repository does not constitute a grant of permission or an open-source license.
+
+All rights are reserved to the fullest extent permitted by applicable law, subject to applicable statutory exceptions and platform terms.
+
+## Licensing Transition
+
+Effective December 16, 2026, new distributions of this project and subsequent updates are subject to this proprietary license, except where otherwise indicated.
+
+Versions previously distributed under the MIT License remain subject to the permissions granted under that license. This licensing change does not retroactively revoke previously granted rights.
+
+All subsequent original contributions, modifications, extensions, and developments by the copyright holder are reserved under this proprietary license unless explicitly stated otherwise.
