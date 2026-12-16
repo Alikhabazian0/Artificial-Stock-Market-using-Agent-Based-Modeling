@@ -146,3 +146,17 @@ link: https://www.nature.com/articles/17290
 7. Collective dynamics of 'small-world' networks
 cite: DJ, WATTS. "Collective dynamics of'small-world'networks." Nature 393, no. 6684 (1998): 409-410.
 link: https://cir.nii.ac.jp/crid/1571417125648012800
+
+## Copyright and Usage Restrictions
+
+© 2026 Ali Khabazian. All rights reserved.
+
+This project is publicly available solely for portfolio demonstration and evaluation purposes.
+
+Effective December 16, 2026, new distributions and subsequent developments are subject to a proprietary license. Unauthorized academic, research, or commercial use of proprietary materials requires prior written permission from the author.
+
+Previously distributed MIT-licensed versions retain their original licensing terms.
+
+See the [LICENSE](LICENSE) file for further details.
+
+## ---
