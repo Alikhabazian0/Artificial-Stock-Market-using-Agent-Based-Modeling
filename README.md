@@ -1,6 +1,8 @@
 # Artificial Stock Market using Agent Based Modeling
+
 This agent-based market model introduces behavioral finance framing biases using a small-world network (Watts &amp; Strogatz). It features fundamentalists (blue), technicalists (orange), and noise traders (pink). Explore wealth dynamics, stock prices, volatility, RSI, and news shocks with adjustable initial wealth.
 
+[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red.svg)](LICENSE)
 # Abstract
 In this model, I introduced some framing biases from behavioral finance lectures into an agent-based model to create an artificial market using a small-world network, based on the famous paper by Watts and Strogatz. There are three types of agents: fundamentalists, technicalists, and noise traders.
 
